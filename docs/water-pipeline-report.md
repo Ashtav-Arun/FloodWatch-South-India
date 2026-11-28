@@ -1,8 +1,8 @@
 # Water-observation snapshot — automated quality audit
 
-- Snapshot generation timestamp: **2026-11-28T07:45:58.903801+00:00**
-- Records in snapshot: **404**
-- Resource files checked: **35**
+- Snapshot generation timestamp: **2026-11-28T19:59:58.250300+00:00**
+- Records in snapshot: **424**
+- Resource files checked: **37**
 - Report generated from this snapshot by the GitHub Actions pipeline; source records are not modified.
 
 ## Measurement types
@@ -10,7 +10,8 @@
 | Measurement | Records |
 |---|---:|
 | Reservoir/regulator discharge | 8 |
-| Reservoir level | 34 |
+| Reservoir level | 45 |
+| Reservoir storage | 9 |
 | River discharge | 211 |
 | River level | 151 |
 
@@ -22,15 +23,15 @@
 | Missing state | 34 | State coverage cannot be assigned from the record |
 | Labelled outside five core states | 16 | Review geography; do not present as an in-area station by default |
 | Missing district | 34 | District-level filtering may be incomplete |
-| Source timezone unspecified | 404 | Preserve the reported timestamp; do not assume UTC or local time |
+| Source timezone unspecified | 424 | Preserve the reported timestamp; do not assume UTC or local time |
 | Duplicate station/type/timestamp groups | 0 | Review possible overlap; records are retained in this report |
 
 ## Records by state label
 
 | State label | Records |
 |---|---:|
+| Andhra Pradesh | 104 |
 | Tamil Nadu | 88 |
-| Andhra Pradesh | 84 |
 | Karnataka | 75 |
 | Telangana | 64 |
 | Kerala | 43 |
@@ -44,6 +45,7 @@
 
 | Configured source | Records | Resources represented | Latest timestamp string in snapshot |
 |---|---:|---:|---|
+| Andhra Pradesh reservoir storage and level | 20 | 2 | 2026-11-27T08:00:00 |
 | Andhra Pradesh river discharge | 2 | 1 | 2026-11-10T08:00:00 |
 | Andhra Pradesh river telemetry | 41 | 4 | 2026-11-27T23:00:00 |
 | Central Water Commission river discharge | 209 | 5 | 2026-11-27T09:15:00 |
@@ -81,9 +83,7 @@ These statuses describe what the collector could retrieve during this run; they 
 
 - **No usable records — Kerala river telemetry / River Water Level Kerala_SW West flowing rivers from Tapi to Tadri (2026 - 2030) Telemetry Hourly CSV:** scanned 0 rows without a usable timestamped numeric record
 | Tamil Nadu river telemetry | checked | 1 | 1 | 0 |
-| Andhra Pradesh reservoir storage and level | source_page_error | 0 | 0 | 0 |
-
-- **Source-page error — Andhra Pradesh reservoir storage and level:** HTTPSConnectionPool(host='www.nwdp.nwic.gov.in', port=443): Max retries exceeded with url: /dataset/reservoir-water-level-manual-daily-andhra-pradesh-surface-water-department (Caused by NameResolutionError("HTTPSConnection(host='www.nwdp.nwic.gov.in', port=443): Failed to resolve 'www.nwdp.nwic.gov.in' ([Errno -5] No address associated with hostname)"))
+| Andhra Pradesh reservoir storage and level | checked | 2 | 2 | 0 |
 | Karnataka reservoir data | checked | 1 | 1 | 0 |
 | Sri Ram Sagar Dam release/discharge | checked | 1 | 1 | 0 |
 | Kaddam head regulator release/discharge | checked | 1 | 1 | 0 |
@@ -110,7 +110,9 @@ These statuses describe what the collector could retrieve during this run; they 
 | Measurement type | Source unit label | Records |
 |---|---|---:|
 | Reservoir/regulator discharge | cusec | 8 |
+| Reservoir level | m | 11 |
 | Reservoir level | source-defined | 34 |
+| Reservoir storage | source-defined | 9 |
 | River discharge | m3/s | 211 |
 | River level | m | 151 |
 
