@@ -1,6 +1,6 @@
 # Water-observation snapshot — automated quality audit
 
-- Snapshot generation timestamp: **2026-12-10T02:58:49.410644+00:00**
+- Snapshot generation timestamp: **2026-12-10T22:38:32.876130+00:00**
 - Records in snapshot: **427**
 - Resource files checked: **37**
 - Report generated from this snapshot by the GitHub Actions pipeline; source records are not modified.
